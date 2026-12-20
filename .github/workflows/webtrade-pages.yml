@@ -2,7 +2,7 @@ name: Webtrade tests and Pages deployment
 on:
   push:
     branches: [main]
-    paths: ['galactic-hypercars-image-preview/**', 'cyber-luxury-agency/**', 'galactic-hypercars/**', '.github/workflows/webtrade-pages.yml']
+    paths: ['index.html', 'sw.js', 'manifest.webmanifest', 'pwa-icon-*.png', 'apple-touch-icon.png', 'galactic-hypercars-image-preview/**', 'cyber-luxury-agency/**', 'galactic-hypercars/**', '.github/workflows/webtrade-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
